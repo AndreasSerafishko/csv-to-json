@@ -1,0 +1,9 @@
+.gradle/
+build/
+!gradle/wrapper/
+.gradle
+build/
+out/
+*.log
+.gradle/
+.DS_Store
